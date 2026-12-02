@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v5.svg" alt="Quasocky: analytics engineering and AI orchestration" width="100%">
+  <img src="assets/banner-v7.svg" alt="Quasocky: analytics engineering and AI orchestration" width="100%">
 </p>
 
 I do **analytics engineering** and **AI orchestration**: semantic models that answer questions for themselves, and agent workflows that take over the repetitive parts of data work. I like checking my own work, so most of what I build ships with its own tests and receipts.
@@ -9,7 +9,7 @@ I do **analytics engineering** and **AI orchestration**: semantic models that an
 | Focus | What that looks like |
 |---|---|
 | **Analytics engineering** | Semantic models built for natural-language Q&A from day one: business-friendly names, explicit measures, proper date tables, shared dimensions. Bronze, silver and gold pipelines in Fabric, an ontology on top, and checks that the numbers agree. |
-| **AI orchestration and workflows** | Conductor-and-specialist agent teams in Copilot Studio with a QA agent and an eval harness, agentic pipelines that translate and document legacy code, and headless automation with Power Automate and Office Scripts. |
+| **AI orchestration and workflows** | A chief of staff agent coordinating specialist and repo agents, with a reviewer, a QA agent and an eval harness. Agent teams in Copilot Studio, agentic pipelines that translate and document legacy code, and headless automation with Power Automate and Office Scripts. |
 | **Power BI as code** | A generator that turns YAML into PBIR reports, TMDL models and paginated RDL, validated against Microsoft's schemas and against what Desktop actually draws. |
 | **Geospatial modelling** | Drive-time reach over real road networks with DuckDB, OSMnx and NetworkX, rendered in WebGL and QGIS. |
 
