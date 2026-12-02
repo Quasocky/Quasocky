@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 120" width="830" height="120" role="img" aria-label="Highlights: 100 million row Power BI model tested, 200+ automated tests, 170.7 million rider-only miles analysed, 120 minute drive-time reach">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .n { font: 700 34px 'Segoe UI', Helvetica, Arial, sans-serif; fill: url(#accent); }
+    .l { font: 400 13px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+  </style>
+
+  <g>
+    <rect x="0" y="0" width="194" height="120" rx="12" fill="url(#bg)"/>
+    <text class="n" x="20" y="58">100M</text>
+    <text class="l" x="20" y="82">rows in the largest</text>
+    <text class="l" x="20" y="100">Power BI model tested</text>
+  </g>
+  <g transform="translate(212 0)">
+    <rect width="194" height="120" rx="12" fill="url(#bg)"/>
+    <text class="n" x="20" y="58">200+</text>
+    <text class="l" x="20" y="82">automated tests behind</text>
+    <text class="l" x="20" y="100">my report generator</text>
+  </g>
+  <g transform="translate(424 0)">
+    <rect width="194" height="120" rx="12" fill="url(#bg)"/>
+    <text class="n" x="20" y="58">170.7M</text>
+    <text class="l" x="20" y="82">rider-only miles in my</text>
+    <text class="l" x="20" y="100">autonomous-safety study</text>
+  </g>
+  <g transform="translate(636 0)">
+    <rect width="194" height="120" rx="12" fill="url(#bg)"/>
+    <text class="n" x="20" y="58">120 min</text>
+    <text class="l" x="20" y="82">drive-time reach, tracked</text>
+    <text class="l" x="20" y="100">Houston to Denver</text>
+  </g>
+</svg>
