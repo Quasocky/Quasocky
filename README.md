@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=2" alt="Quasocky: analytics engineering and AI orchestration" width="100%">
+  <img src="assets/banner.svg?v=3" alt="Quasocky: analytics engineering and AI orchestration" width="100%">
 </p>
 
 I do **analytics engineering** and **AI orchestration**: semantic models that answer questions for themselves, and agent workflows that take over the repetitive parts of data work. I like checking my own work, so most of what I build ships with its own tests and receipts.
