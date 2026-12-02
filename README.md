@@ -6,7 +6,7 @@ I do **analytics engineering** and **AI orchestration**: semantic models that an
 
 ## What I do
 
-| | |
+| Focus | What that looks like |
 |---|---|
 | **Analytics engineering** | Semantic models built for natural-language Q&A from day one: business-friendly names, explicit measures, proper date tables, shared dimensions. Bronze, silver and gold pipelines in Fabric, an ontology on top, and checks that the numbers agree. |
 | **AI orchestration and workflows** | Conductor-and-specialist agent teams in Copilot Studio with a QA agent and an eval harness, agentic pipelines that translate and document legacy code, and headless automation with Power Automate and Office Scripts. |
